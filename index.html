@@ -500,6 +500,11 @@ h3{font-family:var(--sans)!important;font-weight:700!important;letter-spacing:-.
   .fact i{font-size:26px!important}
   .fact b{font-size:14px!important}
 }
+/* pass 3b: stat numbers were painted with a pale gradient clipped to the glyph
+   (-webkit-text-fill-color:transparent from the old theme), which sheared the
+   tops of the digits and washed them out. Solid ink, no clipping. */
+.fact i{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
+  -webkit-text-fill-color:var(--ink)!important;color:var(--ink)!important;line-height:1.2!important}
 
 </style>
 <meta name="robots" content="noindex">
